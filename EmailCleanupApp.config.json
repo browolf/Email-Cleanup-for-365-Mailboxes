@@ -1,0 +1,36 @@
+{
+  "Application": {
+    "Title": "Email Cleanup",
+    "Subtitle": "Find old messages in your Microsoft 365 mailbox",
+    "WindowWidth": 1180,
+    "WindowHeight": 720,
+    "MinimumWindowWidth": 900,
+    "MinimumWindowHeight": 560
+  },
+  "Graph": {
+    "Scopes": [
+      "Mail.ReadWrite"
+    ]
+  },
+  "Search": {
+    "DefaultAgeOptionIndex": 7,
+    "AgeOptions": [
+      { "Label": "6 months", "Months": 6 },
+      { "Label": "1 year", "Months": 12 },
+      { "Label": "2 years", "Months": 24 },
+      { "Label": "3 years", "Months": 36 },
+      { "Label": "5 years", "Months": 60 },
+      { "Label": "7 years", "Months": 84 }
+    ],
+    "ExcludedWellKnownFolders": [
+      "deleteditems",
+      "drafts"
+    ]
+  },
+  "Move": {
+    "DestinationFolder": "deleteditems",
+    "BatchSize": 20,
+    "MaximumRetries": 5,
+    "MaximumRetryDelaySeconds": 30
+  }
+}
